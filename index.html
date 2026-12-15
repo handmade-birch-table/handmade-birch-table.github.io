@@ -487,6 +487,17 @@ q.addEventListener('keydown',function(e){if(e.key==='Enter'&&!e.shiftKey){e.prev
 document.getElementById('lform').onsubmit=function(e){e.preventDefault();var f=e.target,er=document.getElementById('lerr');er.textContent='';
 post('lead',{sid:sid,name:f.name.value,contact:f.contact.value,text:f.text.value}).then(function(j){if(j.ok){f.innerHTML='<h2>Заявка отправлена</h2><p>Спасибо! С вами свяжутся.</p><div class="row"><button type="button" class="go" onclick="this.closest(\'dialog\').close()">Хорошо</button></div>'}else er.textContent=j.error||'Не получилось отправить'}).catch(function(){er.textContent='Нет связи. Попробуйте ещё раз.'})};
 })();
+(function(){var sid;try{sid=sessionStorage.getItem('sid')||Math.random().toString(36).slice(2,12);sessionStorage.setItem('sid',sid)}catch(e){sid=Math.random().toString(36).slice(2,12)}
+var t0=Date.now(),act=0,last=Date.now();
+function tick(){if(!document.hidden)act+=Date.now()-last;last=Date.now()}
+function send(ev,d){tick();var b=JSON.stringify({sid:sid,ev:ev,d:d||'',r:document.referrer.slice(0,200),h:location.hostname,w:innerWidth,t:Math.round(act/1000)});try{navigator.sendBeacon(API+'/stolik-api/hit',new Blob([b],{type:'text/plain'}))}catch(e){}}
+send('view',location.search.slice(0,80));
+var N={'.hero':'начало','#trySec':'примерка','#birch':'о дереве','.plan':'чертёж','.story':'мастер','#cmp':'цены','#order':'заказ'};
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.unobserve(e.target);send('see',e.target._n)}})},{threshold:.25});Object.keys(N).forEach(function(k){var el=document.querySelector(k);if(el){el._n=N[k];io.observe(el)}})}
+document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('a.buy,#askBtn,#leadBtn,.view,#roomBtn,#roomBtn2,.tryvars button,#enter');if(!t)return;send(t.matches('a.buy')?'whatsapp':t.id==='askBtn'?'помощник':t.id==='leadBtn'?'заявка':t.matches('.view')?'фото':t.id==='enter'?'вход':'примерка',(t.dataset.v||t.dataset.r||t.textContent||'').trim().slice(0,40))},true);
+document.addEventListener('visibilitychange',function(){if(document.hidden)send('leave');else last=Date.now()});
+var n=0,iv=setInterval(function(){if(document.hidden)return;send('beat');if(++n>40)clearInterval(iv)},30000);
+})();
 (function(){var o=document.getElementById('ourpic');if(!o)return;if(!('IntersectionObserver' in window)){o.classList.add('go');return}var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){io.disconnect();setTimeout(function(){o.classList.add('go')},900)}},{threshold:.6});io.observe(o)})();
 (function(){var els=document.querySelectorAll('.birch .wrap,.plan .wrap>div,.story,.cmp,.order,.try');if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion:reduce)').matches)return;var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08});els.forEach(function(e){e.classList.add('rv');io.observe(e)})})();
 // вход
