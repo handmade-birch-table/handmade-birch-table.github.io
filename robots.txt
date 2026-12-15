@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://handmade-birch-table.github.io/sitemap.xml
