@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Столик из берёзы 60×60 см ручной работы — Москва</title>
+<meta name="description" content="Столик из берёзы 60×60 см ручной работы. 3D-просмотр, примерка в своей комнате. 11 900 ₽, доставка по Москве бесплатно.">
+<link rel="canonical" href="https://handmade-birch-table.github.io/">
+<meta property="og:title" content="Столик из берёзы 60×60 см — ручная работа">
+<meta property="og:description" content="Настоящая берёза, тёмная тонировка, сделан по чертежу. 11 900 ₽, доставка по Москве бесплатно.">
+<meta property="og:image" content="https://handmade-birch-table.github.io/p1.jpg">
+<meta property="og:url" content="https://handmade-birch-table.github.io/">
+<meta property="og:type" content="product">
+<meta name="theme-color" content="#1d2225">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Onest:wght@300;400;500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Столик из берёзы 60×60 см ручной работы","image":"https://my.getpingfox.com:8443/stolik/p1.jpg","description":"Столик ручной работы: берёза с берёзовым шпоном, тёмная тонировка, скруглённые углы.","material":"Берёза","offers":{"@type":"Offer","price":"11900","priceCurrency":"RUB","availability":"https://schema.org/InStock","areaServed":"Москва"}}</script>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+<style>
+:root{--graphite:#1d2225;--slate:#262d31;--line:#3b4449;--paper:#ece8e1;--mute:#9aa3a7;--wood:#c9a36a;--serif:"Cormorant Garamond",Georgia,serif;--wa:#25d366;--stage1:#f1ede6;--stage2:#cdc6bb}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;overscroll-behavior-y:contain}
+body{margin:0;background:var(--graphite);color:var(--paper);font:400 18px/1.6 Onest,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%}
+h1,h2,h3{font-weight:500;margin:0;letter-spacing:-.02em}
+h1,h2,.grain h3{font-family:var(--serif);letter-spacing:-.01em}
+p{margin:0}
+a{color:inherit}
+button{font:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.buy{display:inline-flex;align-items:center;gap:11px;min-height:56px;padding:0 30px;border-radius:999px;background:var(--paper);color:#1d2225;font-weight:500;font-size:17px;text-decoration:none;transition:transform .15s ease,background .15s ease}
+.buy:hover{background:#fff}
+.buy:active{transform:scale(.98)}
+.buy.sm{min-height:42px;font-size:14px;padding:0 16px;gap:8px}
+.buy.sm svg{width:17px;height:17px}
+.buy svg{width:21px;height:21px;color:#128c4a;flex:none}
+:focus-visible{outline:3px solid var(--paper);outline-offset:3px}
+
+.top{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:20px 0;margin-bottom:28px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--paper)}
+.brand svg{width:44px;height:44px;color:var(--wood);flex:none}
+.brand b{display:block;font-family:var(--serif);font-size:24px;font-weight:600;line-height:1.05;letter-spacing:.01em}
+.brand small{display:block;color:var(--mute);font-size:13px;margin-top:2px}
+.nav2{display:flex;gap:26px;font-size:15px}
+.nav2 a{color:var(--mute);text-decoration:none}
+.nav2 a:hover{color:var(--paper)}
+@media(max-width:700px){.nav2{display:none}.top{margin-bottom:18px}}
+.hero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:56px;align-items:center;padding:8px 0 96px}
+
+/* сцена */
+.stage{position:relative;aspect-ratio:1;border-radius:10px;overflow:hidden;background:radial-gradient(ellipse at 50% 46%,#e9dfd0 0%,#c9b9a4 48%,#7d6c5b 100%);background-size:cover;background-position:center}
+.stage canvas,.stage img.pic{position:absolute;inset:0;width:100%;height:100%}
+.stage img.pic{object-fit:cover}
+.stage canvas{cursor:grab}
+.stage canvas:active{cursor:grabbing}
+.hint{position:absolute;left:50%;bottom:14px;translate:-50% 0;display:flex;gap:8px;align-items:center;padding:7px 14px;border-radius:999px;background:#1d2225cc;color:var(--paper);font-size:14px;pointer-events:none;transition:opacity .4s;white-space:nowrap}
+.hint svg{width:18px;height:18px}
+.hint.off{opacity:0}
+.nav{position:absolute;top:50%;translate:0 -50%;width:42px;height:42px;border-radius:50%;border:0;background:#1d2225b3;color:var(--paper);display:grid;place-items:center;cursor:pointer}
+.nav svg{width:20px;height:20px}
+.nav.prev{left:10px}.nav.next{right:10px}
+.badge{position:absolute;left:14px;top:14px;padding:5px 12px;border-radius:999px;background:#1d2225cc;font-size:13px;color:var(--paper)}
+.views{display:flex;gap:10px;margin-top:12px;align-items:stretch;flex-wrap:wrap}
+.view{padding:0;border:1px solid var(--line);border-radius:6px;background:var(--slate);color:var(--paper);cursor:pointer;width:74px;height:74px;opacity:.6;overflow:hidden;display:grid;place-items:center;font-weight:700}
+.view img{width:100%;height:100%;object-fit:cover}
+.view[aria-pressed=true]{opacity:1;border-color:var(--wood)}
+.room{flex:1 1 220px;display:inline-flex;align-items:center;gap:10px;padding:0 18px;min-height:74px;border:1px dashed var(--wood);border-radius:6px;background:none;color:var(--paper);cursor:pointer;font-size:15px;text-align:left;line-height:1.3}
+.room svg{width:26px;height:26px;color:var(--wood);flex:none}
+.room small{display:block;color:var(--mute);font-size:13px}
+.trysec{background:#15191b;border-block:1px solid var(--line);padding:96px 0}
+.try{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:56px;align-items:center}
+.kick{color:var(--wood);font-size:16px;margin-bottom:14px}
+.try h3{font-family:var(--serif);font-size:clamp(38px,4.6vw,60px);font-weight:500;line-height:1.02;margin:0 0 22px}
+.steps{margin:0 0 26px;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding:14px 0 14px 52px;border-top:1px solid var(--line);color:#cfd3d4}
+.steps li::before{content:counter(s);position:absolute;left:0;top:12px;width:34px;height:34px;border-radius:50%;border:1px solid var(--wood);color:var(--wood);display:grid;place-items:center;font-family:var(--serif);font-size:20px}
+.steps b{color:var(--paper);font-weight:500}
+.priv{color:var(--mute);font-size:14px;margin-top:12px}
+.stage.roomst{background:#262d31 center/cover no-repeat;border-radius:12px;box-shadow:0 30px 70px #0008}
+.how{color:var(--mute);font-size:14px;margin:10px 0 0}
+.tryvars{display:flex;gap:8px;align-items:stretch;padding:12px 0 0;flex-wrap:wrap}
+.tryvars button{padding:0;border:2px solid transparent;border-radius:6px;overflow:hidden;width:76px;background:none;cursor:pointer;opacity:.7}
+.tryvars button[aria-pressed=true]{border-color:var(--wood);opacity:1}
+.tryvars img{width:100%;height:100%;aspect-ratio:10/7;object-fit:cover}
+.tryvars .ownpick{width:auto;opacity:1;border:1px dashed var(--wood);color:var(--paper);padding:0 14px;display:inline-flex;gap:6px;align-items:center;font-size:14px}
+.ownpick svg{width:16px;height:16px;color:var(--wood)}
+.trybtn{display:inline-flex;align-items:center;gap:10px;min-height:58px;padding:0 28px;border-radius:999px;border:0;background:var(--wood);color:#1d1208;font-weight:700;font-size:17px;cursor:pointer}
+.trybtn svg{width:22px;height:22px}
+.roombar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:10px;color:var(--mute);font-size:14px}
+.roombar .presets{display:flex;gap:8px;flex-wrap:wrap}
+.roombar .rb-w{flex:1 1 100%}
+.roombar button[aria-pressed=true]{border-color:var(--wood);color:var(--wood)}
+.roombar button{border:1px solid var(--line);background:var(--slate);color:var(--paper);border-radius:999px;padding:7px 16px;cursor:pointer;font-size:14px}
+
+.where{color:var(--wood);font-size:16px;margin-bottom:18px}
+h1{font-size:clamp(48px,6.4vw,84px);line-height:.98}
+h1 span{display:block;color:var(--wood);font-style:italic;font-size:.62em;margin-top:10px}
+.lead{margin-top:26px;color:#cfd3d4;max-width:46ch}
+.soul{font-style:italic;color:var(--paper)}
+.only{margin-top:22px;padding:14px 18px;border:1px solid #c9a36a4d;background:var(--slate);border-radius:14px;max-width:46ch}
+.only a{color:var(--wood);text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:#c9a36a80}
+.price{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;margin:30px 0 26px;padding-top:26px;border-top:1px solid var(--line)}
+.price strong{font-size:46px;font-weight:600;letter-spacing:-.025em;line-height:1;font-variant-numeric:tabular-nums}
+.price small{color:var(--mute);font-size:15px}
+
+/* берёза */
+.birch{position:relative;background:var(--slate);border-bottom:1px solid var(--line);overflow:hidden}
+.grove{display:block;width:100%;height:clamp(300px,38vw,460px);object-fit:cover;object-position:center 35%;-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}
+.groves{position:relative}
+.groves .grove{opacity:0;transition:opacity .8s ease}
+.groves .grove.on{opacity:1}
+.groves .grove+.grove{position:absolute;inset:0;height:100%}
+.groveb{position:relative}
+.gcap{position:absolute;left:16px;top:16px;z-index:2;max-width:calc(100% - 32px);padding:7px 14px;border-radius:999px;background:#1d2225c7;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:var(--paper);font-size:14px;line-height:1.35}
+.gdots{position:absolute;right:16px;bottom:22%;display:flex;gap:0;z-index:2;padding:0 6px;border-radius:999px;background:#1d2225c7;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:0 0 0 1px #c9a36a66}
+.gdots button{width:34px;height:34px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+.gdots button::before{content:"";width:8px;height:8px;border-radius:50%;background:#ece8e1b3;transition:all .2s}
+.gdots button[aria-current]::before{width:22px;border-radius:5px;background:var(--wood)}
+.birch .wrap{position:relative;padding-bottom:96px;margin-top:8px}
+.birch h2{font-size:clamp(40px,5.2vw,68px);line-height:1.02;max-width:16ch}
+.birch .sub{margin-top:16px;color:#cfd3d4;max-width:52ch}
+.pros{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.pros li{position:relative;overflow:hidden;border-radius:10px;aspect-ratio:3/4;background:var(--graphite)}
+.pros img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pros li>div{position:absolute;left:0;right:0;bottom:0;padding:64px 18px 18px;background:linear-gradient(transparent,#14181ad9 46%,#14181af2)}
+.pros h3{font-size:20px;margin-bottom:6px;color:#fff}
+.pros p{color:#e4e6e6;font-size:15px;line-height:1.45}
+.grain{margin-top:56px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:40px;align-items:center}
+.grain figure{position:relative;margin:0}
+.grain figcaption{position:absolute;left:12px;right:auto;bottom:12px;max-width:calc(100% - 24px);padding:7px 13px;border-radius:6px;background:#1d2225a6;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#ece8e1e6;font-size:14px;line-height:1.35}
+.grain img{display:block;width:100%;height:auto;aspect-ratio:29/20;object-fit:cover;border-radius:8px}
+.grain p{color:#cfd3d4;max-width:48ch}
+.grain h3{font-size:34px;margin-bottom:12px}
+
+.plan .wrap{padding-top:96px;padding-bottom:96px}
+.plan .wrap>div{max-width:860px}
+.drawing{float:left;width:clamp(104px,30%,200px);margin:4px 28px 12px 0}
+.facts{clear:both}
+.plan h2,.story h2{font-size:clamp(36px,4vw,52px);line-height:1.05}
+.plan .intro{margin-top:18px;color:#cfd3d4;max-width:44ch}
+.facts{list-style:none;margin:36px 0 0;padding:0}
+.facts li{display:grid;grid-template-columns:170px 1fr;gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.facts li:last-child{border-bottom:1px solid var(--line)}
+.facts .k{color:var(--mute);font-size:15px;padding-top:2px}
+.drawing{height:auto;color:var(--wood)}
+.drawing text{fill:var(--paper);font:500 17px Onest,system-ui,sans-serif}
+.drawing .note{fill:var(--mute);font-size:13px;font-weight:400}
+
+.story{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:64px;padding:24px 0 40px;align-items:start;border-top:1px solid var(--line);padding-top:96px}
+.story p{color:#cfd3d4;max-width:60ch}
+.works{position:relative;margin-top:24px;aspect-ratio:3/2;border-radius:8px;overflow:hidden;cursor:pointer}
+.works img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s ease}
+.works img.on{opacity:1}
+.uses{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.uses li{background:var(--graphite);padding:0 0 18px;font-size:16px}
+.uses img{width:100%;aspect-ratio:10/7;object-fit:cover;margin-bottom:14px}
+.uses figure{position:relative;margin:0 0 14px}
+.uses figure img{display:block;margin:0}
+.uses figcaption{position:absolute;left:8px;right:8px;bottom:8px;padding:5px 9px;border-radius:8px;background:#1d2225b3;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:#ece8e1;font-size:12px;line-height:1.3;text-align:center}
+.uses .buy.sm{display:flex;width:auto;justify-content:center;margin:14px 14px 0}
+.uses b{display:block;font-weight:500;padding:0 18px}
+.uses li span{padding:0 18px}
+.uses li span{display:block;color:var(--mute);font-size:14px;margin-top:4px}
+.cmp{padding:96px 0 0;margin-top:96px;border-top:1px solid var(--line)}
+.cmp h2{font-size:clamp(36px,4vw,52px);line-height:1.05}
+.cmp .sub2{color:var(--mute);font-size:15px;margin-top:12px;max-width:62ch}
+.mon{max-width:680px;margin-top:32px}
+.mon .scr{border:10px solid #0d1011;border-radius:14px;background:#f4f1ec;color:#22170f;overflow:hidden;box-shadow:0 24px 60px #0007}
+.mon .bar{display:flex;align-items:center;gap:6px;padding:10px 14px;background:#e4dfd7;font-size:13px;color:#6a6258}
+.mon .bar i{width:9px;height:9px;border-radius:50%;background:#b9b1a5}
+.mon .bar span{margin-left:10px;flex:1;background:#fff;border-radius:999px;padding:4px 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mon .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:14px}
+.mon .cd{background:#fff;border-radius:8px;padding:0 16px 14px;border:1px solid #e4dfd7;overflow:hidden}
+.mon .cd img{display:block;width:calc(100% + 32px);max-width:none;margin:0 -16px 10px;height:auto;aspect-ratio:5/2;object-fit:cover;background:#ece7df;filter:saturate(.8)}
+.illu{color:var(--mute);font-size:13px;margin-top:14px;max-width:860px}
+.mon .cd b{display:block;font-family:var(--serif);font-size:22px;font-weight:600;line-height:1.1;margin-bottom:6px}
+.mon .cd span{display:block;font-size:15px;line-height:1.35}
+.mon .cd small{display:block;color:#857c70;font-size:13px;margin-top:4px}
+.mon .leg{width:90px;height:34px;margin:0 auto;background:#0d1011}
+.mon .foot{width:240px;height:10px;margin:0 auto;background:#0d1011;border-radius:6px 6px 0 0}
+@media(max-width:560px){.mon .cards{gap:8px;padding:8px}.mon .cd{padding:0 10px 10px}.mon .cd img{width:calc(100% + 20px);margin:0 -10px 8px}.mon .cd b{font-size:18px;white-space:nowrap}.mon .cd span{font-size:13.5px}.mon .cd small{font-size:12px}.mon .scr{border-width:7px}}
+.ourbox{max-width:860px;margin-top:40px;padding:32px 36px;border:2px solid var(--wood);border-radius:8px;background:linear-gradient(135deg,#c9a36a24,#c9a36a0a 60%);display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:28px 36px;align-items:center}
+.ourimg{position:relative;width:100%;aspect-ratio:4/3;box-shadow:0 18px 44px #0008;border-radius:10px;overflow:hidden}
+.ourimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.ourimg .b{opacity:0;object-position:center;transition:opacity 1.6s ease}
+.ourimg.go .b{opacity:1}
+.ourk{color:var(--wood);font-size:15px}
+.ourt{font-family:var(--serif);font-size:clamp(28px,3vw,36px);line-height:1.1;margin-top:4px}
+.ours{color:#cfd3d4;font-size:16px;line-height:1.9;margin-top:10px;max-width:44ch}
+.nw{white-space:nowrap}
+.ours s{white-space:nowrap;color:var(--mute);text-decoration-thickness:1px}
+.ours strong{color:var(--wood);font-weight:600;padding:2px 9px;border:1px solid #c9a36a80;border-radius:4px;white-space:nowrap}
+.ours2{color:var(--mute);font-size:14px;margin-top:10px;max-width:44ch}
+.ourbox>.ourimg{grid-row:span 2}
+.ourp{display:grid;gap:16px;justify-items:start}
+.ourp b{font-size:44px;font-weight:600;letter-spacing:-.025em;line-height:1;color:var(--wood);white-space:nowrap}
+.rows{list-style:none;margin:28px 0 0;padding:0;max-width:860px}
+.rows li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 20px;align-items:baseline;padding:16px 0;border-top:1px solid var(--line)}
+.rows li>span{flex:1 1 220px}
+.rows small{display:block;color:var(--mute);font-size:14px}
+.rows b{font-family:var(--serif);font-size:26px;font-weight:500;white-space:nowrap;color:var(--mute)}
+.rows .our{border-top:1px solid var(--wood);border-bottom:1px solid var(--wood)}
+.rows .our b{color:var(--wood);font-size:34px}
+.order{margin:96px 0 96px;padding:56px;border:1px solid var(--wood);border-radius:8px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:center}
+.order h2{font-size:clamp(34px,3.6vw,48px);line-height:1.1}
+.order p{margin-top:14px;color:#cfd3d4;max-width:56ch}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.fbrand{display:flex;align-items:center;gap:12px;color:var(--paper)}
+.fbrand svg{width:38px;height:38px;color:var(--wood);flex:none}
+.fbrand b{display:block;font-family:var(--serif);font-size:20px;font-weight:600;line-height:1.1}
+.fbrand small{display:block;color:var(--mute);font-size:13px;margin-top:2px}
+.enter{background:none;border:0;color:#5d676c;cursor:pointer;font-size:14px;padding:0}
+dialog{border:1px solid var(--line);border-radius:10px;background:var(--slate);color:var(--paper);padding:28px;width:min(92vw,380px)}
+dialog::backdrop{background:#000a}
+dialog h2{font-size:22px;margin-bottom:6px}
+dialog p{color:var(--mute);font-size:15px}
+dialog input{width:100%;margin:16px 0 12px;background:var(--graphite);color:var(--paper);border:1px solid var(--line);border-radius:8px;padding:14px;font:inherit;font-size:20px;letter-spacing:.2em;text-align:center}
+dialog .row{display:flex;gap:10px;justify-content:flex-end}
+dialog button{border-radius:999px;padding:10px 20px;cursor:pointer;border:1px solid var(--line);background:none;color:var(--paper)}
+dialog button.go{background:var(--paper);color:var(--graphite);border-color:var(--paper);font-weight:700}
+.err{color:#ff8a7a;font-size:14px;min-height:20px}
+[hidden]{display:none!important}
+.rv{opacity:0;translate:0 18px;transition:opacity .7s ease,translate .7s ease}
+.rv.in{opacity:1;translate:0 0}
+
+@media(max-width:860px){
+  body{font-size:17px}
+  .hero,.story,.order,.grain{grid-template-columns:minmax(0,1fr)}
+  .hero{gap:28px;padding-bottom:56px}
+  .pros{grid-template-columns:1fr 1fr;gap:12px}
+  .plan .wrap{padding-top:52px;padding-bottom:52px}
+  .hero{padding-bottom:64px}
+  .cmp{padding-top:64px;margin-top:64px}
+  .drawing{margin-right:18px}
+  .story{gap:24px;padding-top:64px}
+  .order{padding:32px 24px;gap:24px;margin:64px 0 64px}
+  .facts{margin-top:22px}
+  .facts li{grid-template-columns:96px 1fr;gap:12px;padding:10px 0;font-size:15px;line-height:1.45}
+  .facts .k{font-size:14px;padding-top:1px}
+  .plan h2{font-size:30px}
+  .plan .intro{font-size:16px;margin-top:12px}
+  .where{display:none}
+  .uses{grid-template-columns:1fr 1fr}
+  .buy{width:100%;justify-content:center}
+  .ourbox{grid-template-columns:minmax(0,1fr);padding:22px}
+  .ourimg{aspect-ratio:4/3}
+  .ourp{justify-items:stretch}
+  .works{max-width:none}
+  .trysec{padding:64px 0}
+  .try{grid-template-columns:minmax(0,1fr);gap:32px}
+  .trybtn{width:100%;justify-content:center}
+  .room{margin-left:0;flex:1 1 100%;min-height:60px}
+  .birch .wrap{padding-bottom:64px}
+}
+@media(max-width:460px){.pros{grid-template-columns:1fr}.pros li{aspect-ratio:16/11}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="#" aria-label="Авторская мастерская: мебель из дерева ручной работы">
+      <svg viewBox="0 0 44 44" aria-hidden="true" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round"><circle cx="22" cy="22" r="20.800" stroke-width="1" opacity=".55"/><g transform="translate(22 23) scale(.7) translate(-22 -23)"><path d="M22 6.500 40.500 15.500 22 24.500 3.500 15.500Z" stroke-width="2" fill="currentColor" fill-opacity=".16"/><path d="M3.500 15.500v3.400L22 27.900l18.500-9v-3.400" stroke-width="2"/><path d="M11 15.600c4-2.600 6.500.4 10-1.700s5-3 8.500-2.300M15.500 18.300c3.500-2 5.500.3 8.500-1.300s4.500-2.300 7.500-1.900" stroke-width="1.300"/><path d="M7.200 21.500v14M22 28.500V40M36.800 21.500v14" stroke-width="2.800"/></g></svg>
+      <span><b>Авторская мастерская</b><small>мебель из дерева ручной работы</small></span>
+    </a>
+    <nav class="nav2" aria-label="Разделы"><a href="#trySec">Примерка</a><a href="#birch">О берёзе</a><a href="#order">На заказ</a></nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <div class="stage" id="stage">
+        <img class="pic" id="pic" src="p1.jpg" alt="Столик из берёзы в реальной жизни" width="900" height="1600">
+        <span class="badge" id="badge">В реальной жизни</span>
+        <button class="nav prev" type="button" id="prev" aria-label="Предыдущее"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></svg></button>
+        <button class="nav next" type="button" id="next" aria-label="Следующее"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg></button>
+        <span class="hint off" id="hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 12a8 4 0 0 0 16 0M20 12l-3-2m3 2-2 3"/></svg>Покрутите столик</span>
+      </div>
+      <div class="views" id="views">
+        <button class="view" type="button" data-v="p1.jpg" aria-pressed="true" aria-label="Фото в реальной жизни"><img src="p1.jpg" alt=""></button>
+        <button class="view" type="button" data-v="top.jpg" aria-pressed="false" aria-label="Столешница вблизи"><img src="top.jpg" alt=""></button>
+        <button class="view" type="button" data-v="3d" aria-pressed="false" aria-label="3D-модель, можно покрутить" hidden>3D</button>
+        <button class="view" type="button" data-v="p2.jpg" aria-pressed="false" aria-label="Фото в реальной жизни, вид спереди"><img src="p2.jpg" alt=""></button>
+      </div>
+    </div>
+    <div>
+      <p class="where">Ручная работа из настоящей берёзы</p>
+      <h1>Столик из берёзы<span>60 × 60 см</span></h1>
+      <p class="lead">Handmade от начала до конца. Изготовлен вручную строго по чертежу, без спешки: каждая деталь вымерена, отшлифована и тонирована в несколько слоёв. <em class="soul">Сделан с открытой душой и любовью к дереву.</em></p>
+      <p class="only">Пока это единственный авторский экземпляр. <a href="#order">Принимаем заказы на аналогичные</a> — в вашем размере, оттенке и регионе.</p>
+      <div class="price"><strong>11 900 ₽</strong><small>Доставка по Москве — бесплатно</small></div>
+      <a class="buy" href="https://wa.me/628170914444?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%81%D1%82%D0%BE%D0%BB%D0%B8%D0%BA%20%D0%B8%D0%B7%20%D0%B1%D0%B5%D1%80%D1%91%D0%B7%D1%8B%2060%D1%8560"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1.1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3Z"/></svg>Написать в WhatsApp</a>
+    </div>
+  </section>
+</div>
+
+<section class="trysec" id="trySec" hidden>
+  <div class="wrap">
+    <div class="try">
+      <div class="trytext">
+        <p class="kick">Не выходя из дома</p>
+        <h3>Примерьте столик в своей комнате</h3>
+        <ol class="steps">
+          <li><b>Загрузите фото комнаты.</b> Подойдёт обычный снимок с телефона.</li>
+          <li><b>Выберите вариант.</b> Мы сразу предложим несколько мест и размеров.</li>
+          <li><b>Доведите сами.</b> Крутите столик, двигайте, приближайте — прямо на своём фото.</li>
+        </ol>
+        <button class="trybtn" type="button" id="roomBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3 7h4l2-3h6l2 3h4v13H3z"/><circle cx="12" cy="13" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Загрузить фото комнаты</button>
+        <p class="priv">Фото остаётся в вашем телефоне и никуда не отправляется.</p>
+      </div>
+      <div class="tryview">
+        <div class="stage roomst" id="roomStage"><span class="badge" id="roomBadge">Пример — покрутите столик</span></div>
+        <p class="how">Один палец — крутить. Два пальца — двигать и менять размер.</p>
+        <div class="tryvars" role="group" aria-label="Примеры комнат">
+          <button type="button" data-r="room1.jpg" aria-pressed="true"><img src="tryo1.jpg" alt="Пример комнаты 1" loading="lazy"></button>
+          <button type="button" data-r="room2.jpg" aria-pressed="false"><img src="tryo2.jpg" alt="Пример комнаты 2" loading="lazy"></button>
+          <button type="button" data-r="room3.jpg" aria-pressed="false"><img src="tryo3.jpg" alt="Пример комнаты 3" loading="lazy"></button>
+          <button type="button" class="ownpick" id="roomBtn2"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 5v14M5 12h14"/></svg>Своё фото</button>
+        </div>
+        <div class="roombar" id="ownBar" hidden>
+          <span class="rb-t">Куда поставить:</span>
+          <span class="presets" id="presets"></span>
+          <button type="button" id="roomSave">Сохранить картинку</button>
+          <button type="button" id="roomOther">Другое фото</button>
+        </div>
+        <input type="file" id="roomFile" accept="image/*" hidden>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="birch" id="birch">
+  <div class="groveb"><div class="groves" id="groves"><img class="grove on" src="grain.jpg" alt="Столешница нашего столика из берёзы" width="1160" height="800"><img class="grove" src="g1.jpg" alt="Берёзовая роща" width="1600" height="1067" loading="lazy"><img class="grove" src="g2.jpg" alt="" width="1600" height="1067" loading="lazy"><img class="grove" src="g3.jpg" alt="" width="1600" height="1067" loading="lazy"><img class="grove" src="g4.jpg" alt="" width="1600" height="1067" loading="lazy"></div><p class="gcap" id="gcap">Наш авторский столик из берёзы. Сейчас в продаже</p><div class="gdots" id="gdots" role="group" aria-label="Фото рощи"></div></div>
+  <div class="wrap">
+    <h2>Берёза. Дерево, знакомое с детства</h2>
+    <p class="sub">Столешница сделана из берёзы с берёзовым шпоном — не из плиты с плёнкой «под дерево». Тёплое, светлое, наше дерево, которое видно и чувствуется рукой.</p>
+    <ul class="pros">
+      <li><img src="g1.jpg" alt="" loading="lazy" width="1600" height="1067"><div><h3>Плотная древесина</h3><p>Берёза относится к твёрдым породам и спокойно держит повседневную нагрузку.</p></div></li>
+      <li><img src="g2.jpg" alt="" loading="lazy" width="1600" height="1067"><div><h3>Рисунок не повторяется</h3><p>Узор волокон у каждого листа свой. Второй такой столешницы нет.</p></div></li>
+      <li><img src="g3.jpg" alt="" loading="lazy" width="1600" height="1067"><div><h3>Тонировка, а не краска</h3><p>Несколько слоёв тёплого тёмного тона подчёркивают рисунок дерева и не закрывают его.</p></div></li>
+      <li><img src="g4.jpg" alt="" loading="lazy" width="1600" height="1067"><div><h3>Приятно трогать</h3><p>Поверхность и скруглённые углы отшлифованы вручную, без острых кромок.</p></div></li>
+    </ul>
+    <div class="grain">
+      <figure><img src="grain.jpg" alt="Угол столешницы крупным планом: рисунок берёзы и скруглённая кромка" loading="lazy" width="1160" height="800"><figcaption>Авторская работа, доступна к продаже</figcaption></figure>
+      <div><h3>Рисунок, который не повторить</h3><p>Настоящая столешница этого столика вблизи: волны и «глазки» берёзового шпона под тёплой тонировкой и мягко скруглённая кромка.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="plan">
+  <div class="wrap">
+    
+    <div>
+      <svg class="drawing" viewBox="0 0 220 220" role="img" aria-label="Чертёж столешницы: 60 на 60 сантиметров, скруглённые углы">
+      <g fill="none" stroke="currentColor" stroke-width="1.6">
+        <rect x="24" y="44" width="150" height="150" rx="14"/>
+        <rect x="40" y="60" width="118" height="118" rx="3" stroke-dasharray="4 5" opacity=".5"/>
+        <path d="M24 22v12M174 22v12M24 28h150M190 44h12M190 194h12M196 44v150"/>
+      </g>
+      <text x="99" y="16" text-anchor="middle">60 см</text>
+      <text x="99" y="124" text-anchor="middle">60 × 60</text>
+    </svg>
+      <h2>Сделан по чертежу, проверен по уровню</h2>
+      <p class="intro">Геометрия и устойчивость проверены: столешница строго в уровень, все четыре опоры уверенно стоят на полу, люфтов нет.</p>
+      <ul class="facts">
+        <li><span class="k">Размер</span><span>60 × 60 см</span></li>
+        <li><span class="k">Материал</span><span>Берёза с берёзовым шпоном — не ДСП</span></li>
+        <li><span class="k">Отделка</span><span>Тёплая тёмная тонировка в несколько слоёв</span></li>
+        <li><span class="k">Форма</span><span>Мягко скруглённые углы</span></li>
+        <li><span class="k">Гарантия</span><span>Готов и проверен. Захотите что-то поправить после доставки — доведём до идеала</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="story">
+    <div><h2>Вещь, в которую вложено время</h2><div class="works" id="works" aria-label="Работа с деревом: три кадра"><img class="on" src="w1.jpg" alt="Рубанок и стружка на верстаке" width="1200" height="675"><img src="w2.jpg" alt="Руки мастера выравнивают деревянную заготовку" loading="lazy" width="1200" height="675"><img src="w3.jpg" alt="Ручная шлифовка дерева наждачной бумагой" loading="lazy" width="1200" height="675"><img src="work.jpg" alt="Шлифовка деревянной заготовки в мастерской" loading="lazy" width="1400" height="933"></div></div>
+    <div>
+      <p>Углы аккуратно скруглены и отшлифованы, соединения плотные. Работа велась размеренно — от разметки по чертежу до финишной тонировки с выдержкой каждого слоя.</p>
+      <ul class="uses">
+        <li><img src="try1.jpg" alt="Столик у дивана в гостиной" loading="lazy"><b>В гостиную</b><span>журнальный или придиванный столик</span></li>
+        <li><img src="try3.jpg" alt="Столик у кресла" loading="lazy"><b>К креслу</b><span>для книги, чашки и лампы</span></li>
+        <li><img src="try2.jpg" alt="Столик в светлой комнате" loading="lazy"><b>В спальню или на кухню</b><span>прикроватный столик, под растения, небольшой стол</span></li>
+        <li><figure><img src="grain.jpg" alt="Столешница из берёзы вблизи" loading="lazy"><figcaption>Та самая авторская работа</figcaption></figure><b>В подарок</b><span>вещь, сделанная руками, а не на фабрике</span><a class="buy sm" href="https://wa.me/628170914444?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%81%D1%82%D0%BE%D0%BB%D0%B8%D0%BA%20%D0%B8%D0%B7%20%D0%B1%D0%B5%D1%80%D1%91%D0%B7%D1%8B%2060%D1%8560"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1.1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3Z"/></svg>Заказать его</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="cmp">
+    <h2>Сколько стоит похожее</h2>
+    <p class="sub2">Цены из открытых каталогов мастерских и магазинов, декабрь 2026. Сравниваем со столиками из берёзы и массива, а не с плитой из масс-маркета.</p>
+    <div class="mon" role="img" aria-label="Подборка цен на похожие столики из каталогов">
+      <div class="scr">
+        <div class="bar"><i></i><i></i><i></i><span>столик из берёзы ручная работа</span></div>
+        <div class="cards">
+          <div class="cd"><img src="c1.jpg" alt="Деревянный столик-тумба" loading="lazy" width="640" height="420"><b>29 000 ₽</b><span>Столик-тумба из массива берёзы с мозаикой</span><small>площадка мастеров, ручная работа</small></div>
+          <div class="cd"><img src="c2.jpg" alt="Журнальный стол из дуба" loading="lazy" width="640" height="420"><b>от 25 000 ₽</b><span>Журнальные столы из дуба</span><small>столярная мастерская</small></div>
+          <div class="cd"><img src="c3.jpg" alt="Журнальный столик из массива" loading="lazy" width="640" height="420"><b>от 35 775 ₽</b><span>Журнальные столики из массива берёзы</span><small>московское производство, под заказ</small></div>
+          <div class="cd"><img src="c4.jpg" alt="Небольшой столик из массива" loading="lazy" width="640" height="420"><b>41 650 ₽</b><span>Столик из массива берёзы 50 × 50 × 45 см</span><small>магазин дизайнерской мебели, со скидкой</small></div>
+        </div>
+      </div>
+      <div class="leg"></div><div class="foot"></div>
+    </div>
+    <p class="illu">Фото в карточках иллюстративные: показывают тип изделия, цены — из каталогов.</p>
+    <div class="ourbox"><div class="ourimg" id="ourpic"><img src="ours.jpg" alt="Наш столик из берёзы" loading="lazy" width="648" height="486"><img class="b" src="top.jpg" alt="Столешница нашего столика вблизи" loading="lazy"></div><div><p class="ourk">Наше изделие</p><p class="ourt">Столик из берёзы 60 × 60 см</p><p class="ours">Ручная работа.<br>Доставка по Москве <span class="nw"><s>1 500 ₽</s> <strong>бесплатно</strong></span><br>В другие города отправим транспортной компанией</p><p class="ours2">Более чем вдвое дешевле похожих. Пока один — авторская работа.</p></div><div class="ourp"><b>11 900 ₽</b><a class="buy" href="https://wa.me/628170914444?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%81%D1%82%D0%BE%D0%BB%D0%B8%D0%BA%20%D0%B8%D0%B7%20%D0%B1%D0%B5%D1%80%D1%91%D0%B7%D1%8B%2060%D1%8560"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1.1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3Z"/></svg>Заказать сейчас</a></div></div>
+  </section>
+
+  <section class="order" id="order">
+    <div>
+      <h2>Нужен другой размер? Сделаем на заказ</h2>
+      <p>Этот столик пока один. Принимаем заказы на аналогичные и на другие небольшие вещи из дерева: другой размер, высота, форма или оттенок тонировки — под ваш интерьер.</p><p>Напишите с любым вопросом — спокойно всё обсудим: цену, срок, доставку.</p>
+    </div>
+    <a class="buy" href="https://wa.me/628170914444?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%81%D1%82%D0%BE%D0%BB%D0%B8%D0%BA%20%D0%B8%D0%B7%20%D0%B1%D0%B5%D1%80%D1%91%D0%B7%D1%8B%2060%D1%8560"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1.1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3Z"/></svg>Купить или обсудить</a>
+  </section>
+</div>
+
+<footer><div class="wrap"><div class="fbrand"><svg viewBox="0 0 44 44" aria-hidden="true" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round"><circle cx="22" cy="22" r="20.800" stroke-width="1" opacity=".55"/><g transform="translate(22 23) scale(.7) translate(-22 -23)"><path d="M22 6.500 40.500 15.500 22 24.500 3.500 15.500Z" stroke-width="2" fill="currentColor" fill-opacity=".16"/><path d="M3.500 15.500v3.400L22 27.900l18.500-9v-3.400" stroke-width="2"/><path d="M11 15.600c4-2.600 6.500.4 10-1.700s5-3 8.500-2.300M15.500 18.300c3.500-2 5.500.3 8.500-1.300s4.500-2.300 7.500-1.900" stroke-width="1.300"/><path d="M7.200 21.500v14M22 28.500V40M36.800 21.500v14" stroke-width="2.800"/></g></svg><span><b>Авторская мастерская</b><small>мебель из дерева ручной работы · Москва</small></span></div><button class="enter" type="button" id="enter">Вход</button></div></footer>
+
+<dialog id="dlg">
+  <form method="dialog" id="lf">
+    <h2>Вход в кабинет</h2>
+    <p>Введите код, который вам прислали.</p>
+    <input id="code" inputmode="numeric" autocomplete="off" maxlength="8" aria-label="Код">
+    <div class="err" id="err"></div>
+    <div class="row"><button type="button" id="cancel">Отмена</button><button class="go" type="submit">Войти</button></div>
+  </form>
+</dialog>
+
+<script>
+var API=location.hostname.indexOf('github.io')>=0?'https://my.getpingfox.com:8443':'';
+// берёзы на фоне сменяют друг друга
+(function(){var g=[].slice.call(document.querySelectorAll('#groves .grove')),box=document.getElementById('gdots'),i=0,hold=0;if(g.length<2||!box)return;
+  var d=g.map(function(_,k){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Фото '+(k+1)+' из '+g.length);b.onclick=function(){go(k);hold=Date.now()+25000};box.appendChild(b);return b});
+  function go(k){g[i].classList.remove('on');d[i].removeAttribute('aria-current');i=k;g[i].classList.add('on');d[i].setAttribute('aria-current','true');var c=document.getElementById('gcap');if(c)c.hidden=g[i].getAttribute('src')!=='grain.jpg'}
+  go(0); if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  var n=0;(function tick(){setTimeout(function(){if(Date.now()>hold){if(i===0){n=n%(g.length-1)+1;go(n)}else go(0)}tick()},i===0?2600:1500)})()})();
+// плавное появление блоков
+(function(){var w=[].slice.call(document.querySelectorAll('#works img')),box=document.getElementById('works'),i=0,t;if(w.length<2)return;function go(n){w[i].classList.remove('on');i=(n+w.length)%w.length;w[i].classList.add('on')}function run(){clearInterval(t);if(!matchMedia('(prefers-reduced-motion:reduce)').matches)t=setInterval(function(){go(i+1)},4800)}box.addEventListener('click',function(){go(i+1);run()});run()})();
+(function(){var o=document.getElementById('ourpic');if(!o)return;if(!('IntersectionObserver' in window)){o.classList.add('go');return}var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){io.disconnect();setTimeout(function(){o.classList.add('go')},2200)}},{threshold:.6});io.observe(o)})();
+(function(){var els=document.querySelectorAll('.birch .wrap,.plan .wrap>div,.story,.cmp,.order,.try');if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion:reduce)').matches)return;var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08});els.forEach(function(e){e.classList.add('rv');io.observe(e)})})();
+// вход
+(function(){
+  var d=document.getElementById('dlg'),c=document.getElementById('code'),e=document.getElementById('err');
+  document.getElementById('enter').onclick=function(){e.textContent='';c.value='';d.showModal()};
+  document.getElementById('cancel').onclick=function(){d.close()};
+  document.getElementById('lf').onsubmit=function(ev){
+    ev.preventDefault();
+    fetch(API+'/stolik-api/login',{method:'POST',headers:{'Content-Type':'text/plain'},body:JSON.stringify({code:c.value.trim()})})
+      .then(function(r){return r.json()}).then(function(j){if(j.url)location.href=API+j.url;else e.textContent='Код не подошёл'})
+      .catch(function(){e.textContent='Нет связи, попробуйте ещё раз'});
+  };
+})();
+</script>
+
+<script type="module">
+import * as THREE from 'three';
+import {OrbitControls} from './vendor/OrbitControls.js';
+import {RoomEnvironment} from './vendor/RoomEnvironment.js';
+THREE.Cache.enabled=true;
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+// столик: размеры в метрах, по фото
+function buildTable(onReady){
+  const S=0.6, T=0.02, H=0.58, R=0.045, LEG=0.046, INS=0.062, AP=0.05, g=new THREE.Group(), L=new THREE.TextureLoader();
+  const tex=L.load('wood.jpg',onReady); tex.colorSpace=THREE.SRGBColorSpace; tex.anisotropy=8; tex.repeat.set(1/S,1/S); tex.offset.set(0.5,0.5);
+  const legTex=L.load('leg.jpg'); legTex.colorSpace=THREE.SRGBColorSpace; legTex.wrapS=legTex.wrapT=THREE.RepeatWrapping; legTex.repeat.set(4,1.6); legTex.anisotropy=8;
+  const apTex=L.load('leg.jpg'); apTex.colorSpace=THREE.SRGBColorSpace; apTex.wrapS=apTex.wrapT=THREE.RepeatWrapping; apTex.rotation=Math.PI/2; apTex.repeat.set(3,0.6);
+  const mTop=new THREE.MeshStandardMaterial({map:tex,roughness:0.78}), mEdge=new THREE.MeshStandardMaterial({color:0x2e1a11,roughness:0.8});
+  const mLeg=new THREE.MeshStandardMaterial({map:legTex,roughness:0.85}), mAp=new THREE.MeshStandardMaterial({map:apTex,roughness:0.85});
+  const rr=(h,r)=>{const s=new THREE.Shape();s.moveTo(-h+r,-h);s.lineTo(h-r,-h);s.quadraticCurveTo(h,-h,h,-h+r);s.lineTo(h,h-r);s.quadraticCurveTo(h,h,h-r,h);s.lineTo(-h+r,h);s.quadraticCurveTo(-h,h,-h,h-r);s.lineTo(-h,-h+r);s.quadraticCurveTo(-h,-h,-h+r,-h);return s};
+  const h=S/2, b=0.004;
+  const top=new THREE.Mesh(new THREE.ExtrudeGeometry(rr(h,R),{depth:T-2*b,bevelEnabled:true,bevelThickness:b,bevelSize:b,bevelSegments:4,curveSegments:16}),[mTop,mEdge]);
+  top.rotation.x=-Math.PI/2; top.position.y=H-T+b; top.castShadow=true; g.add(top);
+  const lh=H-T, lp=h-INS-LEG/2, gLeg=new THREE.ExtrudeGeometry(rr(LEG/2,0.006),{depth:lh,bevelEnabled:false,curveSegments:6});
+  { const p=gLeg.attributes.position, uv=gLeg.attributes.uv, n=gLeg.attributes.normal;
+    for(let i=0;i<p.count;i++) if(Math.abs(n.getZ(i))<0.5) uv.setXY(i,(Math.atan2(p.getY(i),p.getX(i))/(2*Math.PI))+0.5,p.getZ(i)/lh); }
+  for(const [x,z] of [[1,1],[1,-1],[-1,1],[-1,-1]]){ const l=new THREE.Mesh(gLeg,mLeg); l.rotation.x=-Math.PI/2; l.position.set(x*lp,0,z*lp); l.castShadow=true; g.add(l); }
+  const al=2*lp-LEG;
+  for(const [x,z,r] of [[0,1,0],[0,-1,0],[1,0,1],[-1,0,1]]){ const a=new THREE.Mesh(new THREE.BoxGeometry(al,AP,0.02),mAp); a.position.set(x*lp,lh-AP/2,z*lp); if(r)a.rotation.y=Math.PI/2; a.castShadow=true; g.add(a); }
+  return g;
+}
+
+function makeViewer(stage,before,onReady){
+  let renderer; try{ renderer=new THREE.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:false}); }catch(e){ return null; }
+  const lite=matchMedia("(pointer:coarse)").matches||innerWidth<700; renderer.setPixelRatio(Math.min(devicePixelRatio,lite?1.5:2)); renderer.outputColorSpace=THREE.SRGBColorSpace; renderer.toneMapping=THREE.NoToneMapping;
+  renderer.shadowMap.enabled=true; renderer.shadowMap.type=THREE.VSMShadowMap;
+  const cv=renderer.domElement; stage.insertBefore(cv,before); cv.style.touchAction='none';
+  const scene=new THREE.Scene(); scene.environment=new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(),0.04).texture; scene.environmentIntensity=0.22;
+  const cam=new THREE.PerspectiveCamera(26,1,0.05,30), ctl=new OrbitControls(cam,cv);
+  ctl.enableDamping=true; ctl.minPolarAngle=0.35; ctl.maxPolarAngle=1.5;
+  const key=new THREE.DirectionalLight(0xffe9cf,2.1); key.position.set(0.7,3.4,0.9); key.castShadow=true;
+  key.shadow.mapSize.set(lite?1024:2048,lite?1024:2048); key.shadow.radius=22; key.shadow.blurSamples=lite?10:25; key.shadow.bias=-0.0008;
+  Object.assign(key.shadow.camera,{left:-1,right:1,top:1,bottom:-1,near:0.5,far:6}); scene.add(key);
+  const rim=new THREE.DirectionalLight(0xfff1dd,0.7); rim.position.set(-1.6,1.2,-1.2); scene.add(rim);
+  scene.add(new THREE.HemisphereLight(0xffe2c0,0x5a3a26,0.7));
+  const floor=new THREE.Mesh(new THREE.PlaneGeometry(8,8),new THREE.ShadowMaterial({opacity:0.38})); floor.rotation.x=-Math.PI/2; floor.receiveShadow=true; scene.add(floor);
+  scene.add(buildTable(onReady));
+  const v={cv,cam,ctl,renderer,scene,tilt:false,on:true,need:240}; ctl.addEventListener('change',()=>{v.need=Math.max(v.need,4)}); let fr=0;
+  const size=()=>{const w=stage.clientWidth,h=stage.clientHeight;if(!w||!h)return;renderer.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();v.need=Math.max(v.need,4)};
+  new ResizeObserver(size).observe(stage); size();
+  let vis=true; new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis)v.need=Math.max(v.need,30)}).observe(stage);
+  const sph=new THREE.Spherical(), off=new THREE.Vector3();
+  renderer.setAnimationLoop(()=>{ if(!vis||!v.on)return;
+    if(v.tilt){off.copy(cam.position).sub(ctl.target);sph.setFromVector3(off);sph.phi+=(0.72-sph.phi)*0.012;off.setFromSpherical(sph);cam.position.copy(ctl.target).add(off)}
+    ctl.update(); fr++; if(v.need>0||v.tilt||ctl.autoRotate||fr%45===0){ if(v.need>0)v.need--; renderer.render(scene,cam) } });
+  // поставить столик: угол, наклон, расстояние, сдвиг вправо и вверх
+  v.place=(az,el,dist,dx,dy)=>{ const dir=new THREE.Vector3(Math.sin(az)*Math.cos(el),Math.sin(el),Math.cos(az)*Math.cos(el));
+    const right=new THREE.Vector3().crossVectors(new THREE.Vector3(0,1,0),dir).normalize(), up=new THREE.Vector3().crossVectors(dir,right);
+    ctl.target.set(0,0.27,0).addScaledVector(right,-dx).addScaledVector(up,-dy); cam.position.copy(ctl.target).addScaledVector(dir,dist); ctl.update() };
+  return v;
+}
+
+// ——— первый экран: фото и 3D ———
+const stage=document.getElementById('stage'), pic=document.getElementById('pic'), hint=document.getElementById('hint'), badge=document.getElementById('badge');
+const views=[...document.querySelectorAll('.view')], b3d=views.find(x=>x.dataset.v==='3d');
+const LBL={'p1.jpg':'В реальной жизни','p2.jpg':'В реальной жизни','top.jpg':'Столешница вблизи','3d':'3D-модель — покрутите'};
+let started=false;
+const hero=makeViewer(stage,badge,()=>{ if(started)return; started=true; b3d.hidden=false; });
+if(hero){
+  hero.cv.hidden=true; hero.on=false; hero.ctl.enablePan=false; hero.ctl.enableZoom=false; hero.ctl.autoRotate=!reduce; hero.ctl.autoRotateSpeed=1.6;
+  hero.cam.position.set(1.4,0.86,1.65); hero.ctl.target.set(0,0.28,0);
+  hero.ctl.addEventListener('start',()=>{hero.ctl.autoRotate=false;hero.tilt=false;hint.classList.add('off')});
+}
+function show(v){
+  views.forEach(x=>x.setAttribute('aria-pressed',x.dataset.v===v?'true':'false'));
+  const is3d=v==='3d'&&hero; if(hero){hero.cv.hidden=!is3d;hero.on=is3d} pic.hidden=is3d; badge.textContent=LBL[v];
+  if(is3d){hero.tilt=hero.ctl.autoRotate;hint.classList.remove('off');setTimeout(()=>hint.classList.add('off'),5000)}
+  else{pic.src=v;pic.alt='Столик из берёзы 60×60 см: '+LBL[v].toLowerCase();hint.classList.add('off')}
+}
+views.forEach(x=>x.onclick=()=>show(x.dataset.v));
+const order=()=>views.filter(x=>!x.hidden).map(x=>x.dataset.v), cur=()=>views.find(x=>x.getAttribute('aria-pressed')==='true').dataset.v;
+const step=d=>{const o=order();show(o[(o.indexOf(cur())+d+o.length)%o.length])};
+document.getElementById('prev').onclick=()=>step(-1); document.getElementById('next').onclick=()=>step(1);
+let sx=null; pic.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
+pic.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;sx=null;if(Math.abs(dx)>40)step(dx<0?1:-1)});
+
+// ——— примерка в комнате: живая модель на фото ———
+const rs=document.getElementById('roomStage');
+const room=rs&&makeViewer(rs,document.getElementById('roomBadge'),()=>{document.getElementById('trySec').hidden=false});
+if(room){
+  const rb=document.getElementById('roomBadge'), file=document.getElementById('roomFile'), pbox=document.getElementById('presets'), own=document.getElementById('ownBar');
+  room.scene.traverse(o=>{if(o.isDirectionalLight&&o.castShadow){o.intensity=1.55;o.shadow.radius=34;o.position.set(0.5,3.6,1.4)} if(o.material&&o.material.isShadowMaterial)o.material.opacity=0.26; if(o.isHemisphereLight)o.intensity=0.95});
+  room.ctl.screenSpacePanning=true; room.ctl.minDistance=1.2; room.ctl.maxDistance=12;
+  const SAMPLE={'room1.jpg':[0.9,0.22,5.2,0.2,-0.8],'room2.jpg':[0.9,0.22,5.2,0.5,-0.72],'room3.jpg':[0.9,0.22,5.2,0.35,-0.72]};
+  // варианты для фото покупателя: [название, угол, наклон, расстояние, вправо, вверх]
+  const PRE=[['У стены справа',0.9,0.24,5.4,0.55,-0.7],['У стены слева',-0.6,0.24,5.4,-0.55,-0.7],['По центру',0.6,0.34,4.4,0,-0.55],['Крупно',0.6,0.4,3.0,0,-0.3],['Вдалеке',0.4,0.2,7.5,0.2,-0.6]];
+  let img=null;
+  const samples=[...document.querySelectorAll('.tryvars button[data-r]')];
+  function setBg(url){ rs.style.backgroundImage='url('+url+')'; }
+  function sample(b){ img=null; setBg(b.dataset.r); room.place(...SAMPLE[b.dataset.r]); rb.textContent='Пример — покрутите столик'; own.hidden=true;
+    samples.forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false')); loadImg(b.dataset.r); }
+  let bgImg=null; function loadImg(u){ const i=new Image(); i.onload=()=>{bgImg=i}; i.src=u; }
+  samples.forEach(b=>b.onclick=()=>sample(b)); sample(samples[0]);
+  function preset(i){ room.place(...PRE[i].slice(1)); [...pbox.children].forEach((b,k)=>b.setAttribute('aria-pressed',k===i?'true':'false')); }
+  PRE.forEach((p,i)=>{const b=document.createElement('button');b.type='button';b.textContent=p[0];b.onclick=()=>preset(i);pbox.appendChild(b)});
+  const pick=()=>file.click();
+  document.getElementById('roomBtn').onclick=pick; document.getElementById('roomBtn2').onclick=pick; document.getElementById('roomOther').onclick=pick;
+  file.onchange=()=>{ const f=file.files[0]; if(!f)return; const url=URL.createObjectURL(f), im=new Image();
+    im.onload=()=>{ img=im; bgImg=im; setBg(url); samples.forEach(x=>x.setAttribute('aria-pressed','false')); own.hidden=false; rb.textContent='Ваша комната — крутите и двигайте столик'; preset(0);
+      rs.scrollIntoView({behavior:'smooth',block:'center'}); };
+    im.src=url; file.value=''; };
+  document.getElementById('roomSave').onclick=()=>{ if(!bgImg)return; const W=1400, c=document.createElement('canvas'); c.width=c.height=W; const g=c.getContext('2d');
+    const s=Math.max(W/bgImg.width,W/bgImg.height), w=bgImg.width*s, h=bgImg.height*s; g.drawImage(bgImg,(W-w)/2,(W-h)/2,w,h);
+    room.renderer.render(room.scene,room.cam); g.drawImage(room.cv,0,0,W,W);
+    c.toBlob(bl=>{const a=document.createElement('a');a.href=URL.createObjectURL(bl);a.download='stolik-v-komnate.jpg';a.click()},'image/jpeg',0.9); };
+}
+</script>
+</body>
+</html>
